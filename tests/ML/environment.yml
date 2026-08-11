@@ -1,0 +1,9 @@
+name: ML_deep_bloom
+dependencies: 
+  - python=3.13
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - lightgbm

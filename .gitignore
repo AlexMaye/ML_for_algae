@@ -1,0 +1,15 @@
+*.zip
+*.cfg
+*.toml
+*.csv
+*.pkl
+*.7z
+*.tif
+*.json
+*.pyc
+*.txt
+tests/ML/deep_learning/tuning_dir
+*.Identifier
+*.egg-info
+src/ml_project/__pycache__/
+/Data

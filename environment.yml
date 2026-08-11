@@ -1,0 +1,16 @@
+name: ALGA
+dependencies: #No deep learning yet
+  - python=3.13
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - jupyter
+  - optuna
+  - lightgbm
+  - shap
+  - ephem #For sunrise time on each day
+  - pip
+  - pip: # Include pip dependencies last
+    - whittaker-eilers
